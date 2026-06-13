@@ -224,7 +224,7 @@ Generate Debug APK:
 APK location:
 
 ```text
-app/build/outputs/apk/release/app-release.apk
+WalletApp/app-release.apk
 ```
 
 ---
