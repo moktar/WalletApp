@@ -1,6 +1,7 @@
 package com.moktar.walletapp.core.ui.components
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -16,10 +17,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.moktar.walletapp.R
 import com.moktar.walletapp.core.ui.theme.Surface
 import com.moktar.walletapp.core.ui.theme.TextMuted
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 
 @Composable
 fun WalletSearchBar(
@@ -46,5 +49,21 @@ fun WalletSearchBar(
             color = TextMuted,
             style = MaterialTheme.typography.bodyMedium
         )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun WalletSearchBarPreview() {
+    WalletAppTheme {
+        Box(
+            modifier = Modifier
+                .background(MaterialTheme.colorScheme.background)
+                .padding(16.dp)
+        ) {
+            WalletSearchBar(
+                placeholder = "Search for services..."
+            )
+        }
     }
 }
