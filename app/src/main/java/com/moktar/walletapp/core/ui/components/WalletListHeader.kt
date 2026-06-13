@@ -31,6 +31,8 @@ import com.moktar.walletapp.core.ui.theme.White
 fun WalletListHeader(
     title: String,
     searchPlaceholder: String,
+    query: String,
+    onQueryChange: (String) -> Unit,
     modifier: Modifier = Modifier,
     onFilterClick: () -> Unit = {}
 ) {
@@ -53,6 +55,8 @@ fun WalletListHeader(
             verticalAlignment = Alignment.CenterVertically
         ) {
             WalletSearchBar(
+                query = query,
+                onQueryChange = onQueryChange,
                 placeholder = searchPlaceholder,
                 modifier = Modifier.weight(1f)
             )
@@ -80,7 +84,9 @@ fun WalletListHeaderPreview() {
     WalletAppTheme {
         WalletListHeader(
             title = "Transactions",
-            searchPlaceholder = "Search transactions"
+            searchPlaceholder = "Search transactions",
+            query = "",
+            onQueryChange = {}
         )
     }
 }
