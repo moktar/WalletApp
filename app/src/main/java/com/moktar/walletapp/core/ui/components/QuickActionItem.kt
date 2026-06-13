@@ -16,6 +16,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.moktar.walletapp.core.ui.theme.TextPrimary
+import androidx.compose.ui.tooling.preview.Preview
+import com.moktar.walletapp.R
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 
 @Composable
 fun QuickActionItem(
@@ -41,6 +44,17 @@ fun QuickActionItem(
             overflow = TextOverflow.Ellipsis,
             textAlign = TextAlign.Center,
             style = MaterialTheme.typography.labelSmall
+        )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun QuickActionItemPreview() {
+    WalletAppTheme {
+        QuickActionItem(
+            title = "Electricity",
+            iconRes = R.drawable.ic_electricity
         )
     }
 }
