@@ -26,6 +26,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.moktar.walletapp.R
 import com.moktar.walletapp.core.navigation.BottomNavItem
@@ -35,6 +36,7 @@ import com.moktar.walletapp.core.ui.theme.BorderLight
 import com.moktar.walletapp.core.ui.theme.PrimaryRed
 import com.moktar.walletapp.core.ui.theme.TextMuted
 import com.moktar.walletapp.core.ui.theme.TextSecondary
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 import com.moktar.walletapp.core.ui.theme.White
 
 @Composable
@@ -164,5 +166,13 @@ private fun ScanFab(
             style = MaterialTheme.typography.labelSmall,
             fontWeight = FontWeight.Bold
         )
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun WalletBottomBarPreview() {
+    WalletAppTheme {
+        WalletBottomBar(selectedRoute = Routes.Home.route)
     }
 }
