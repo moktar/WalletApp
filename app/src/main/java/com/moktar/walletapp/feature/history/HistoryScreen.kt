@@ -38,6 +38,7 @@ fun HistoryRoute(
 
     HistoryScreen(
         uiState = uiState,
+        onSearchQueryChange = viewModel::onSearchQueryChange,
         onRouteSelected = onRouteSelected
     )
 }
@@ -46,6 +47,7 @@ fun HistoryRoute(
 fun HistoryScreen(
     uiState: HistoryUiState,
     modifier: Modifier = Modifier,
+    onSearchQueryChange: (String) -> Unit = {},
     onRouteSelected: (Routes) -> Unit = {}
 ) {
     Scaffold(
@@ -67,6 +69,7 @@ fun HistoryScreen(
         } else {
             HistoryContent(
                 uiState = uiState,
+                onSearchQueryChange = onSearchQueryChange,
                 contentPadding = innerPadding
             )
         }
@@ -76,6 +79,7 @@ fun HistoryScreen(
 @Composable
 private fun HistoryContent(
     uiState: HistoryUiState,
+    onSearchQueryChange: (String) -> Unit,
     contentPadding: PaddingValues,
     modifier: Modifier = Modifier
 ) {
@@ -95,7 +99,9 @@ private fun HistoryContent(
         item {
             WalletListHeader(
                 title = "Transaction History",
-                searchPlaceholder = "Search"
+                searchPlaceholder = "Search",
+                query = uiState.searchQuery,
+                onQueryChange = onSearchQueryChange
             )
         }
 
