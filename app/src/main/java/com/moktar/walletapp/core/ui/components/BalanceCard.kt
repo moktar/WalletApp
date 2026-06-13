@@ -26,6 +26,8 @@ import com.moktar.walletapp.core.ui.theme.BorderLight
 import com.moktar.walletapp.core.ui.theme.TextPrimary
 import com.moktar.walletapp.core.ui.theme.TextSecondary
 import com.moktar.walletapp.core.ui.theme.White
+import androidx.compose.ui.tooling.preview.Preview
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 
 @Composable
 fun BalanceCard(
@@ -113,5 +115,17 @@ private fun BalanceActionButton(
                 style = MaterialTheme.typography.labelSmall
             )
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun BalanceCardPreview() {
+    WalletAppTheme {
+        BalanceCard(
+            balance = "$385.00",
+            rewardCoins = "5,400 Coins",
+            modifier = Modifier.padding(16.dp)
+        )
     }
 }
