@@ -20,9 +20,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.moktar.walletapp.R
 import com.moktar.walletapp.core.ui.theme.HeaderRed
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 import com.moktar.walletapp.core.ui.theme.White
 
 @Composable
@@ -69,5 +71,16 @@ fun WalletListHeader(
                 )
             }
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun WalletListHeaderPreview() {
+    WalletAppTheme {
+        WalletListHeader(
+            title = "Transactions",
+            searchPlaceholder = "Search transactions"
+        )
     }
 }
