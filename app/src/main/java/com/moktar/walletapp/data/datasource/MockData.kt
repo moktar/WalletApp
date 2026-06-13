@@ -117,7 +117,7 @@ object MockData {
         ),
         Transaction(
             id = "txn-002",
-            counterpartyName = "Junaedi",
+            counterpartyName = "Ahnaf",
             type = "Bank Transfer",
             date = "5 Jul 2023",
             amount = 75_000.0,
@@ -127,7 +127,7 @@ object MockData {
         ),
         Transaction(
             id = "txn-003",
-            counterpartyName = "Junaedi",
+            counterpartyName = "Rownaf",
             type = "Top Up",
             date = "5 Jul 2023",
             amount = 345_000.0,
@@ -141,6 +141,126 @@ object MockData {
             type = "Sent to Friend",
             date = "5 Jul 2023",
             amount = 75_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_sent_friend
+        ),
+        Transaction(
+            id = "txn-005",
+            counterpartyName = "Bablu",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 35_000.0,
+            isIncome = false,
+            status = "Fail",
+            icon = R.drawable.ic_bank_transfer
+        ),
+        Transaction(
+            id = "txn-006",
+            counterpartyName = "Mamun",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 735_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_top_up
+        ),
+        Transaction(
+            id = "txn-007",
+            counterpartyName = "Kawser",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 25_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_sent_friend
+        ),
+        Transaction(
+            id = "txn-008",
+            counterpartyName = "Sumon",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 45_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_top_up
+        ),
+        Transaction(
+            id = "txn-009",
+            counterpartyName = "Habib",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 70_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_bank_transfer
+        ),
+        Transaction(
+            id = "txn-010",
+            counterpartyName = "Razzak",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 125_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_sent_friend
+        ),
+        Transaction(
+            id = "txn-011",
+            counterpartyName = "Jakir khan",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 75_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_top_up
+        ),
+        Transaction(
+            id = "txn-012",
+            counterpartyName = "Mahfuz",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 55_000.0,
+            isIncome = false,
+            status = "Fail",
+            icon = R.drawable.ic_sent_friend
+        ),
+        Transaction(
+            id = "txn-013",
+            counterpartyName = "Hafiz",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 5_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_qr_payment
+        ),
+        Transaction(
+            id = "txn-014",
+            counterpartyName = "Fahim",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 715_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_sent_friend
+        ),
+        Transaction(
+            id = "txn-015",
+            counterpartyName = "Rahman",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 12_000.0,
+            isIncome = false,
+            status = "Success",
+            icon = R.drawable.ic_qr_payment
+        ),
+        Transaction(
+            id = "txn-016",
+            counterpartyName = "Lami",
+            type = "Sent to Friend",
+            date = "5 Jul 2023",
+            amount = 5_000.0,
             isIncome = false,
             status = "Success",
             icon = R.drawable.ic_sent_friend
