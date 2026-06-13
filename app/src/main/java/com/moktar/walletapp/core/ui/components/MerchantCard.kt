@@ -21,12 +21,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.moktar.walletapp.R
 import com.moktar.walletapp.core.ui.theme.TextPrimary
 import com.moktar.walletapp.core.ui.theme.TextSecondary
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 import com.moktar.walletapp.core.ui.theme.WarningOrange
 import com.moktar.walletapp.core.ui.theme.White
+import com.moktar.walletapp.data.datasource.MockData
 
 @Composable
 fun MerchantCard(
@@ -95,5 +98,21 @@ fun MerchantCard(
                 textAlign = TextAlign.Center
             )
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun MerchantCardPreview() {
+    val merchant = MockData.merchants[0]
+    WalletAppTheme {
+        MerchantCard(
+            name = merchant.name,
+            category = merchant.category,
+            distance = merchant.distance,
+            rating = merchant.rating.toString(),
+            logoRes = merchant.logo,
+            modifier = Modifier.padding(16.dp)
+        )
     }
 }
