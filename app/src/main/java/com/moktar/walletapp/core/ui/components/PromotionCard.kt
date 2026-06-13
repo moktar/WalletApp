@@ -20,11 +20,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.moktar.walletapp.core.ui.theme.PrimaryRed
 import com.moktar.walletapp.core.ui.theme.PrimaryRedDark
 import com.moktar.walletapp.core.ui.theme.WarningOrange
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 import com.moktar.walletapp.core.ui.theme.White
 
 @Composable
@@ -99,6 +101,20 @@ fun PromotionCard(
                     )
                 }
             }
+        }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun PromotionCardPreview() {
+    WalletAppTheme {
+        Box(modifier = Modifier.padding(16.dp)) {
+            PromotionCard(
+                title = "Up to 50% Off",
+                subtitle = "On your first bill payment",
+                badge = "LIMITED TIME"
+            )
         }
     }
 }
