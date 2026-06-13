@@ -19,13 +19,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.moktar.walletapp.core.ui.theme.ExpenseRed
 import com.moktar.walletapp.core.ui.theme.IncomeBlue
 import com.moktar.walletapp.core.ui.theme.SuccessGreen
 import com.moktar.walletapp.core.ui.theme.TextPrimary
 import com.moktar.walletapp.core.ui.theme.TextSecondary
+import com.moktar.walletapp.core.ui.theme.WalletAppTheme
 import com.moktar.walletapp.core.ui.theme.White
+import com.moktar.walletapp.data.datasource.MockData
 
 @Composable
 fun TransactionCard(
@@ -96,5 +99,23 @@ fun TransactionCard(
                 )
             }
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun TransactionCardPreview() {
+    val transaction = MockData.transactions[0]
+    WalletAppTheme {
+        TransactionCard(
+            counterpartyName = transaction.counterpartyName,
+            type = transaction.type,
+            date = transaction.date,
+            amount = if (transaction.isIncome) "+ Rp ${transaction.amount}" else "- Rp ${transaction.amount}",
+            isIncome = transaction.isIncome,
+            status = transaction.status,
+            iconRes = transaction.icon,
+            modifier = Modifier.padding(16.dp)
+        )
     }
 }
